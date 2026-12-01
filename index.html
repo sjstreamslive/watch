@@ -1920,7 +1920,7 @@ async function openPlayer(id, index){
 
   const record = state.currentStreams[index];
   if(record) await playRecord(record, index);
-  else $("player-container").innerHTML = `<div class="screen-msg">No playable streams for this match.</div>`;
+  else $("player-container").innerHTML = `<div class="screen-msg">THE MATCH HAS NOT STARTED YET PLEASE WAIT</div>`;
 }
 
 /* ============================================================
